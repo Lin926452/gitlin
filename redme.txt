@@ -1,2 +1,4 @@
 git redme
 git soft
+add test
+redme test
